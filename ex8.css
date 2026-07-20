@@ -1,0 +1,25 @@
+.caixa{
+    width: 180px;
+    height: 80px;
+    padding: 10px;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a{
+    border: 2px solid black;
+}
+
+.b{
+    border: 2px dashed black;
+}
+
+.c{
+    border: 2px dotted black;
+}
+
+.d{
+    border: 2px double black;
+}

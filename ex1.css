@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+
+    
+}
+
+.botao-ler{
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    margin-top: 15px;
+    width: 100px;
+    height: 30px;
+}
+
+.card-noticia{
+    margin: 30px 0;
+      background-color: #f9f9f9;
+}

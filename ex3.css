@@ -1,0 +1,27 @@
+.esqcima{
+    position: fixed;
+    top: 0px ;
+    left: 0px;
+    background-color: red;
+}
+
+.dircima{
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    background-color: blue;
+}
+
+.esqbaixo{
+position: fixed;
+left: 0px;
+bottom: 0px;
+background-color: green;
+}
+
+.dirbaixo{
+position: fixed;
+bottom: 0px;
+right: 0px;
+background-color: yellow;
+}

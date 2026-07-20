@@ -1,0 +1,31 @@
+body{
+  display: flex;
+    justify-content: center;
+    margin-top: 20px;
+   
+}
+
+.cartao{
+   width: 350px;
+   background-color: rgb(172, 216, 245);
+    border: 2px solid black;
+    padding: 20px;
+    margin-top: 30px;
+    
+
+}
+
+h3, h2, .cartao, p, img{
+    text-align: center;
+    font-family: Arial;
+}
+
+h2{
+    color: rgb(80, 92, 197) ;
+}
+
+img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}

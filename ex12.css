@@ -1,0 +1,47 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.site{
+    background-color: rgb(217, 137, 236);
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu{
+    background-color: rgb(231, 102, 182);
+    border: 2px solid black;
+    width: 150px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteudo{
+    flex: 1;
+    background-color: rgb(221, 121, 163);
+    border: 2px solid black;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rodape{
+     background-color: rgb(137, 170, 240);
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+}
+
+.principal{
+    display: flex;
+}
+
+.site,
+.principal,
+.rodape{
+    margin-bottom: 10px;
+}

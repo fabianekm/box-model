@@ -1,0 +1,173 @@
+.bandeira{
+    width: 300px;
+    height: 200px;
+    border: 1px solid #ccc;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* ITÁLIA */
+
+.I-verde{
+    background-color: #009246;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 0px;
+}
+
+.I-branco{
+    background-color: white;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 100px;
+}
+
+.I-vermelho{
+    background-color: #ce2b37;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 200px;
+}
+
+/* BÉLGICA */
+
+.B-preto{
+    background-color: black;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 0px;
+}
+
+.B-amarelo{
+    background-color: #fdda24;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 100px;
+}
+
+.B-vermelho{
+    background-color: #ce2b37;
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 200px;
+}
+
+/* POLÔNIA */
+
+.P-branca{
+    background-color: white;
+    width: 300px;
+    height: 100px;
+    position: absolute;
+    top: 0px;
+}
+
+.P-vermelha{
+    background-color: #dc143c;
+    width: 300px;
+    height: 100px;
+    position: absolute;
+    top: 100px;
+}
+
+/* ALEMANHA */
+
+.A-preta{
+    background-color: black;
+    width: 300px;
+    height: 66px;
+    position: absolute;
+    top: 0px;
+}
+
+.A-vermelha{
+    background-color: #dd0000;
+    width: 300px;
+    height: 67px;
+    position: absolute;
+    top: 66px;
+}
+
+.A-amarela{
+    background-color: #ffce00;
+    width: 300px;
+    height: 67px;
+    position: absolute;
+    top: 133px;
+}
+
+/* INGLATERRA */
+
+.inglaterra{
+    background-color: white;
+}
+
+.IG-horizontal{
+    background-color: #ce1124;
+    width: 300px;
+    height: 40px;
+    position: absolute;
+    top: 80px;
+}
+
+.IG-vertical{
+    background-color: #ce1124;
+    width: 40px;
+    height: 200px;
+    position: absolute;
+    left: 130px;
+}
+
+/* SUÉCIA */
+
+.suecia{
+    background-color: #006aa7;
+}
+
+.S-horizontal{
+    background-color: #fecc00;
+    width: 300px;
+    height: 30px;
+    position: absolute;
+    top: 85px;
+}
+
+.S-vertical{
+    background-color: #fecc00;
+    width: 30px;
+    height: 200px;
+    position: absolute;
+    left: 90px;
+}
+
+/* BRASIL */
+
+.brasil{
+    background-color: #009c3b;
+}
+
+.losango{
+    width: 140px;
+    height: 140px;
+    background-color: #d1b608;
+    position: absolute;
+    top: 30px;
+    left: 80px;
+    transform: rotate(45deg);
+}
+
+.circulo{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #063eaf;
+    position: absolute;
+    top: 55px;
+    left: 105px;
+}
